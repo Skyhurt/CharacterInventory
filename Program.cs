@@ -18,7 +18,7 @@ class Program
     static void Main(string[] args)
     {
         string[] itemNames = { "Epee", "Bouclier", "Hache", "Flamberge" };
-        int[] itemQuantities = {1, 1, 1, 1};
+        int[] itemQuantities = {1, 3, 4, 6};
         int[] itemValues = {20, 30, 40, 50 };
         for (int i = 0; i < itemNames.Length; i++)
         {
@@ -26,5 +26,6 @@ class Program
         }
         Console.WriteLine("Le nombre total de l'inventaire est de " + itemNames.Length);
         Console.WriteLine("La valeur totale de l'inventaire en pièce d'or est de " + ((itemValues[0] * itemQuantities[0]) + (itemValues[1] * itemQuantities[1]) + (itemValues[2] * itemQuantities[2]) + (itemValues[3] * itemQuantities[3]) + " pièces d'or !"));
+        
     }
 }
