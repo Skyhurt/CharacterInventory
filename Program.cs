@@ -22,8 +22,9 @@ class Program
         int[] itemValues = {20, 30, 40, 50 };
         for (int i = 0; i < itemNames.Length; i++)
         {
-            Console.WriteLine(itemNames[i] + " " + itemQuantities[i] + " " + itemValues[i]);
+            Console.WriteLine(itemNames[i] + " " + itemQuantities[i] + " " + itemValues[i]);    
         }
-
+        Console.WriteLine("Le nombre total de l'inventaire est de " + itemNames.Length);
+        Console.WriteLine("La valeur totale de l'inventaire en pièce d'or est de " + itemValues[0] + itemValues[1] + itemValues[2] + itemValues[3] + " pièces d'or !");
     }
 }
