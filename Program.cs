@@ -20,6 +20,10 @@ class Program
         string[] itemNames = { "Epee", "Bouclier", "Hache", "Flamberge" };
         int[] itemQuantities = {15, 27, 33, 41};
         int[] itemValues = {20, 30, 40, 50 };
+        for (int i = 0; i < itemNames.Length; i++)
+        {
+            Console.WriteLine(itemNames[i] + " " + itemQuantities[i] + " " + itemValues[i]);
+        }
 
     }
 }
