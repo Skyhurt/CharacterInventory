@@ -17,6 +17,9 @@ class Program
 {
     static void Main(string[] args)
     {
-        
+        string[] itemNames = { "Epee", "Bouclier", "Hache", "Flamberge" };
+        int[] itemQuantities = {15, 27, 33, 41};
+        int[] itemValues = {20, 30, 40, 50 };
+
     }
 }
